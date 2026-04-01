@@ -1,0 +1,32 @@
+{
+  "name": "airvenue-ai",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "latest",
+    "@ai-sdk/openai": "^3.0.49",
+    "@supabase/supabase-js": "latest",
+    "ai": "latest",
+    "googleapis": "^140.0.0",
+    "next": "14.2.0",
+    "openai": "latest",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "resend": "latest",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.0",
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "eslint": "8.57.0",
+    "eslint-config-next": "14.2.0",
+    "typescript": "5.3.3"
+  }
+}
