@@ -8,6 +8,7 @@ import { supabase } from '@/lib/supabase'
 import { Resend } from 'resend'
 import { ensureChatSession, appendChatMessages, getChatHistory, updateChatSessionUser, getSessionFacts, updateSessionFacts } from '@/lib/history'
 import { google } from 'googleapis'
+import type { Venue } from '@/types'
 
 const corsHeaders = {
   'Access-Control-Allow-Origin': '*',
@@ -43,7 +44,7 @@ export async function POST(req: Request) {
     return withCors(new Response('Missing messages', { status: 400 }))
   }
 
-  let venue = null
+  let venue: Venue | null = null
   if (venueSlug) {
     venue = await getVenueBySlug(venueSlug)
   } else if (channel && channelId) {
